@@ -1,4 +1,4 @@
-As of version 1.0.0, metaJSON use a template engine (mustache) to generate code. This means changes of generated code are easier and do not require some Python knowledge.
+As of version 1.0.0, metaJSON use a template engine [mustache](http://mustache.github.io/mustache.5.html) to generate code. This means changes of generated code are easier and do not require some Python knowledge.
 
 Here's the template files for the iOS code:
 ```
