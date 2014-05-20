@@ -98,6 +98,7 @@ Template files use [mustache](http://mustache.github.io/mustache.5.html) syntax.
 | types._type         	| base-type   	| reference full object definition   	|
 | types.className     	| base-type   	| and also name                      	|
 
+NOTE: Template keys with dot notation means the second part of the key is accessible only inside the first part key.
 
 | Template Functions  	| Comments                           	|
 |---------------------	|------------------------------------	|
