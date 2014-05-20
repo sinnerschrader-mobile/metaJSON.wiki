@@ -44,41 +44,30 @@ Template files use [mustache](http://mustache.github.io/mustache.5.html) syntax.
 
 | Template Keys       	| metaJSON    	| Comments                           	|
 |---------------------	|-------------	|------------------------------------	|
-| projectPrefix       	| -           	| Options passed by commandline      	|
-| date                	| -           	|                                    	|
-| humanClassName      	| name        	|                                    	|
-| machineClassName    	| name        	|                                    	|
-| baseTypeIsObject    	| base-type   	|                                    	|
-| baseClassName       	| base-type   	|                                    	|
-| custom_classes      	| base-type   	| go through base-type of properties 	|
-| numberProperties    	| property    	|                                    	|
-| stringProperties    	| property    	|                                    	|
-| booleanProperties   	| property    	|                                    	|
-| dataProperties      	| property    	|                                    	|
-| dateProperties      	| property    	|                                    	|
-| arrayProperties     	| property    	|                                    	|
-| objectProperties    	| property    	|                                    	|
-| undefinedProperties 	| property    	|                                    	|
-| comment             	| description 	|                                    	|
-| varName             	| name        	|                                    	|
-| variableName        	| name        	|                                    	|
-| capitalizeVarName   	| name        	|                                    	|
+| prefix              	| -           	| Options passed by commandline      	|
+| date                	| -           	| year of current date               	|
+| baseTypeIsObject    	| base-type   	| false if inherits from another metaObject 	|
+| baseClassName       	| base-type   	| classname of base class            	|
+| custom_classes      	| base-type   	| go through base-type of properties, list of Classe names 	|
+| numberProperties    	| property    	| properties with base-type number   	|
+| stringProperties    	| property    	| properties with base-type string   	|
+| booleanProperties   	| property    	| properties with base-type boolean  	|
+| dataProperties      	| property    	| properties with base-type data     	|
+| dateProperties      	| property    	| properties with base-type date     	|
+| arrayProperties     	| property    	| properties with base-type array    	|
+| objectProperties    	| property    	| properties with base-type object   	|
+| undefinedProperties 	| property    	| properties with base-type multi and any   	|
+| description         	| description 	|                                    	|
+| varName             	| name        	| processed name to avoid clash generated code. i.e. : id to {{prefix}}Id 	|
 | name                	| name        	|                                    	|
 | required            	| required    	|                                    	|
 | maxValue            	| maxValue    	|                                    	|
-| maxValue.value      	| maxValue    	|                                    	|
 | minValue            	| minValue    	|                                    	|
-| minValue.value      	| minValue    	|                                    	|
 | regex               	| regex       	|                                    	|
-| regex.value         	| regex       	|                                    	|
 | maxLength           	| maxLength   	|                                    	|
-| maxLength.value     	| maxLength   	|                                    	|
 | minLength           	| minLength   	|                                    	|
-| minLength.value     	| minLength   	|                                    	|
 | maxCount            	| maxCount    	|                                    	|
-| maxCount.value      	| maxCount    	|                                    	|
 | minCount            	| minCount    	|                                    	|
-| minCount.value      	| minCount    	|                                    	|
 | hasOneSubtype       	| subType     	|                                    	|
 | hasMultipleSubtypes 	| subType     	|                                    	|
 | hasNoBasetypes      	| subType     	|                                    	|
@@ -91,7 +80,7 @@ Template files use [mustache](http://mustache.github.io/mustache.5.html) syntax.
 | hasBooleanType      	| base-type   	|                                    	|
 | subtypes            	| subType     	|                                    	|
 | subtypes.subtype    	| subType     	|                                    	|
-| subtypes._subtype   	| subType     	|                                    	|
+| subtypes._subtype   	| subType     	| reference full object definition   	|
 | subtypes.className  	| subType     	|                                    	|
 | types               	| base-type   	|                                    	|
 | types.type          	| base-type   	|                                    	|
