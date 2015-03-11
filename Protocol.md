@@ -91,6 +91,7 @@ You can also use just one of those ("minValue" or "maxValue").
 }
 ```
 	
+* A field of this type stores Base64-encoded binary data.
 * "maxLength" and "minLength" are optional, to validate this type.
 * "maxLength" should be always same or bigger than "minLength".
 
